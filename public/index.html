@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Трекер заявок (offline-first)</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Трекер заявок</h1>
+    <span id="net-status" class="net online" role="status">Онлайн</span>
+    <span id="queue-count">В очереди на отправку: 0</span>
+    <button type="button" id="sync-now">Синхронизировать сейчас</button>
+  </header>
+
+  <main>
+    <form id="task-form">
+      <input type="text" id="task-title" placeholder="Новая заявка" maxlength="200" autocomplete="off" required>
+      <select id="task-priority" aria-label="Приоритет">
+        <option value="low">Низкий</option>
+        <option value="medium" selected>Средний</option>
+        <option value="high">Высокий</option>
+      </select>
+      <button type="submit">Добавить</button>
+    </form>
+
+    <p id="empty" hidden>Заявок пока нет.</p>
+    <ul id="task-list" class="tasks"></ul>
+
+    <h2>Журнал синхронизации</h2>
+    <ul id="log" class="log"></ul>
+    <p id="sw-status" class="meta">Service Worker: проверка...</p>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

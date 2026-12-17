@@ -1,0 +1,18 @@
+[
+  {
+    "id": "6f1b2f0e-8a54-4d0f-9d0a-0c1d2e3f4a51",
+    "title": "Проверить датчик на складе №3",
+    "priority": "high",
+    "done": false,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "a3c9d7b1-52e4-4c6a-8f10-7b8c9d0e1f22",
+    "title": "Заказать упаковочную ленту",
+    "priority": "low",
+    "done": true,
+    "createdAt": "2026-12-02T10:30:00.000Z",
+    "updatedAt": "2026-12-03T08:15:00.000Z"
+  }
+]
